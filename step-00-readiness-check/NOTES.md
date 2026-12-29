@@ -10,7 +10,7 @@ Free
 | --- | --- | --- |
 | 1. Ask Claude, then check its answer | Passed | The filtered rows for C001 with Open status and the total amount. |
 | 2. Working with your project's coordinator (free route, no project) | Passed | The email summaries and the numbered policy section headings. |
-| 3. Keeping your work with GitHub Desktop | | |
+| 3. Keeping your work with GitHub Desktop | Passed | I reviewed NOTES.md in GitHub Desktop and verified that the commit is visible on my public GitHub fork. |
 
 ## Checked total
 
